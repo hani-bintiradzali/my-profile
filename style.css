@@ -1,0 +1,72 @@
+body {
+  background-color: #fce4ec; 
+  color: #333333;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300; 
+  line-height: 1.6;
+  padding: 40px;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  color: #8da081; 
+  font-weight: bold;
+}
+
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  margin: 0 auto; 
+  text-align: center;
+  width: 900px;
+}
+
+a {
+  color: #708264;
+  font-weight: 400;
+  text-decoration: none;
+  transition: 0.3s; 
+}
+
+a:hover {
+  color: #333333;   
+  font-weight: 600; 
+  text-decoration: underline;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; 
+  border: 5px solid white; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+  margin: 20px 0; 
+  object-fit: cover;
+}
+
+
+
+@media (max-width: 960px) {
+  
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  
+  .container {
+    width: 300px;
+  }
+}
